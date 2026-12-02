@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Тату Машина: тату-студия в Астане, коллектив мастеров</title>
+<meta name="description" content="Тату-студия «Тату Машина» в Астане, ул. Сырдария 30. Коллектив из 13 мастеров, ежемесячный флэш-день, удаление татуировок. Запись заранее, через WhatsApp.">
+<meta property="og:title" content="Тату Машина — тату-студия в Астане">
+<meta property="og:description" content="Коллектив мастеров, ежемесячный флэш-день, INKLINK. ул. Сырдария 30.">
+<meta property="og:image" content="https://batyrhan01.github.io/tatu-mashina/share.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Russo+One&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#131210;--bg2:#1b1a17;--ink:#ece6da;--muted:#a39d90;--line:#34322c;--accent:#d2593a;--olive:#4b5242}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Fira Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.logo{font-family:"Russo One","Fira Sans",sans-serif;font-weight:400;letter-spacing:.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px;font-weight:600}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin:0 0 16px}
+.lead{color:var(--muted);max-width:640px;margin:0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:16px;border:0;cursor:pointer}
+.btn:hover{background:#e0674a}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ink)}
+/* header */
+header{position:sticky;top:0;z-index:300;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:19px;line-height:1}
+.logo small{display:block;font-family:"Fira Sans";font-size:10px;letter-spacing:.2em;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:26px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+header .btn{padding:10px 20px;font-size:15px}
+/* hero */
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,6.2vw,76px);line-height:1.02;margin:0 0 24px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--muted);font-size:19px;max-width:520px;margin:0 0 32px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:36px 0 0;padding:0;list-style:none;font-size:15px;color:var(--muted)}
+.facts b{color:var(--ink);font-weight:600}
+.hero figure{margin:0;position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
+.hero figure img{width:100%;height:100%;object-fit:cover}
+.hero figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(transparent,rgba(0,0,0,.7));font-size:13px;color:#ddd}
+/* coverflow */
+.cf-sec{padding-top:24px;text-align:center}
+.cf-sec .lead{margin:0 auto}
+.cf-sec h2{margin-top:0}
+.cf{position:relative;margin-top:24px;--cf-card:clamp(148px,22vw,260px)}
+.cf-frame{overflow:hidden;padding:40px 0;cursor:grab;touch-action:pan-y;outline:none}
+.cf-frame:active{cursor:grabbing}
+.cf-frame:focus-visible{box-shadow:inset 0 0 0 2px var(--accent)}
+.cf-track{position:relative;height:var(--cf-card);transform-style:preserve-3d;user-select:none;-webkit-user-select:none}
+.cf-card{position:absolute;left:50%;top:0;width:var(--cf-card);aspect-ratio:1;border-radius:16px;overflow:hidden;background:var(--line);box-shadow:0 18px 40px -16px rgba(0,0,0,.75);will-change:transform}
+.cf-card img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.cf-arrow{position:absolute;top:50%;z-index:200;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:color-mix(in srgb,var(--bg) 85%,transparent);color:var(--ink);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+.cf-arrow svg{width:20px;height:20px}
+.cf-prev{left:8px}.cf-next{right:8px}
+.cf-cap{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px;min-height:236px}
+.cf-cap .sub{font-size:15px;color:var(--muted);margin:0}
+.cf-cap h3{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:10px 0 0}
+.cf-cap h3 a{color:inherit;text-decoration:none;border-bottom:2px solid var(--accent)}
+.cf-cap dl{width:100%;max-width:340px;margin:26px 0 0;font-size:15px}
+.cf-cap dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cf-cap dt{color:var(--muted)}
+.cf-cap dd{margin:0;font-weight:600;text-align:right}
+.cf-cap .note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.cf-cap.swap .sub,.cf-cap.swap h3{animation:cf-fade .35s ease}
+@keyframes cf-fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.cf-dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.cf-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--ink);opacity:.25;cursor:pointer}
+.cf-dots button[aria-current="true"]{opacity:1}
+.cf-dots button::after{content:"";display:block;margin:-10px}
+@media (max-width:600px){.cf{--cf-card:56vw}}
+/* masters */
+.masters{background:var(--bg2);border-block:1px solid var(--line)}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;align-items:start}
+.names{display:flex;flex-wrap:wrap;gap:10px}
+.names button{font:inherit;font-size:16px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 18px;cursor:pointer}
+.names button:hover{border-color:var(--muted)}
+.names button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--bg);min-height:250px}
+.panel h3{font-size:28px;margin:0 0 4px}
+.panel .tag{color:var(--muted);font-size:14px;margin:0 0 18px}
+.panel blockquote{margin:0 0 20px;padding:0 0 0 16px;border-left:3px solid var(--accent);font-size:16px}
+.panel blockquote cite{display:block;font-size:13px;color:var(--muted);font-style:normal;margin-top:4px}
+.panel .none{color:var(--muted);font-size:15px;margin:0 0 20px}
+.panel .row{display:flex;flex-wrap:wrap;gap:10px}
+.panel .btn{padding:11px 20px;font-size:15px}
+/* events */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.card{border:1px solid var(--line);border-radius:18px;padding:30px;background:var(--bg2)}
+.card h3{font-size:26px;margin:0 0 12px}
+.card p{margin:0 0 12px;color:var(--muted)}
+.card p b{color:var(--ink);font-weight:600}
+.card ul{margin:0 0 12px;padding-left:20px;color:var(--muted)}
+.card .small{font-size:14px}
+/* studio */
+.studio .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.photos img{border-radius:14px;width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.photos img:nth-child(2){margin-top:36px}
+.studio ul{padding:0;margin:24px 0 0;list-style:none}
+.studio li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.studio li span{color:var(--muted)}
+/* reviews */
+.rev{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:40px}
+.rev figure{margin:0;border-top:2px solid var(--accent);padding-top:16px}
+.rev p{margin:0 0 10px}
+.rev figcaption{font-size:14px;color:var(--muted)}
+/* find */
+.find .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.find dl{margin:24px 0 28px}
+.find dl div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line)}
+.find dt{color:var(--muted)}
+.find dd{margin:0;text-align:right;font-weight:500}
+.find .box{border-radius:18px;overflow:hidden;background:var(--bg2);min-height:300px}
+.find .box img{width:100%;height:100%;object-fit:cover}
+footer{padding:36px 0 100px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.bar{display:none}
+@media (max-width:860px){
+  nav{display:none}
+  section{padding:64px 0}
+  .hero .wrap,.pick,.two,.studio .wrap,.find .wrap,.rev{grid-template-columns:1fr}
+  .hero{padding-top:32px}
+  .hero figure{aspect-ratio:1/1}
+  .find .box{order:-1;min-height:0;aspect-ratio:4/3}
+  header .btn{display:none}
+  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:400;gap:10px;padding:10px 14px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .bar a{flex:1;text-align:center;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Тату Машина">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#ece6da" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="28" height="28" rx="3"/><path d="M10 11h14M17 11v15M17 26l-2-4h4z" /></svg>
+      <span>ТАТУ МАШИНА<small>TATU MASHINA · АСТАНА</small></span>
+    </a>
+    <nav>
+      <a href="#masters">Мастера</a>
+      <a href="#flash">Флэш-день</a>
+      <a href="#studio">Студия</a>
+      <a href="#find">Как найти</a>
+    </nav>
+    <a class="btn" href="https://wa.me/77004570221?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8E." target="_blank" rel="noopener">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Тату-студия · Астана</p>
+      <h1>Тату Машина. <em>Коллектив</em> мастеров на Сырдарии</h1>
+      <p>Тринадцать мастеров, у каждого свой стиль и свой Instagram. Запись заранее, эскиз обсуждаем в WhatsApp.</p>
+      <div class="cta">
+        <a class="btn" href="https://wa.me/77004570221?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%82%D0%B0%D1%82%D1%83." target="_blank" rel="noopener">Написать в WhatsApp</a>
+        <a class="btn ghost" href="#masters">Выбрать мастера</a>
+      </div>
+      <ul class="facts">
+        <li><b>5,0</b> в 2ГИС, 243 оценки</li>
+        <li><b>ул. Сырдария, 30</b>, 1 этаж</li>
+        <li>По предварительной записи</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/hero.webp" alt="Зал студии: кирпичная стена, деревянные колонны, ковёр, кушетки и рамки с работами" width="1000" height="1500" fetchpriority="high">
+      <figcaption>Зал студии, снимок из 2ГИС</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cf-sec" id="raboty">
+  <div class="wrap">
+    <p class="eyebrow">Работы и студия</p>
+    <h2>Что здесь набивают</h2>
+    <p class="lead">Листайте или тяните: графика, японская классика, реализм, аниме в цвете. Под каждым фото ссылка на запись с готовым текстом.</p>
+  </div>
+  <div class="cf" role="region" aria-roledescription="карусель" aria-label="Работы и интерьер студии">
+    <div class="cf-frame" tabindex="0"><div class="cf-track"></div></div>
+    <button class="cf-arrow cf-prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+    <button class="cf-arrow cf-next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
+  </div>
+  <div class="cf-cap" aria-live="polite">
+    <p class="sub"></p>
+    <h3><a href="#" target="_blank" rel="noopener"></a></h3>
+    <dl></dl>
+    <p class="note">Фото из 2ГИС. Автора каждой работы уточним при записи.</p>
+  </div>
+  <div class="cf-dots"></div>
+</section>
+
+<section class="masters" id="masters">
+  <div class="wrap">
+    <p class="eyebrow">К кому записаться</p>
+    <h2>Тринадцать мастеров, у каждого свой Instagram</h2>
+    <p class="lead">Список из поста студии от 3 ноября 2026. Выберите мастера: покажем, что о нём пишут в 2ГИС, и дадим ссылку на его работы.</p>
+    <div class="pick">
+      <div class="names" id="names" role="group" aria-label="Мастера студии"></div>
+      <div class="panel" id="panel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="flash">
+  <div class="wrap">
+    <p class="eyebrow">Флэш-день и INKLINK</p>
+    <h2>Раз в месяц готовые эскизы, раз в год своя тату-встреча</h2>
+    <div class="two">
+      <div class="card">
+        <h3>Ежемесячный флэш-день</h3>
+        <p>Мастера готовят коллекцию авторских эскизов на одну тему. Каждый эскиз один, его бронируют заранее.</p>
+        <p><b>3 ноября 2026:</b> тема «Оружие», в гостях Степан Негур.</p>
+        <p class="small">Эскиз бронируют в директе студии или напрямую у мастера. Тему и дату следующего дня смотрите в Instagram или спросите в WhatsApp.</p>
+        <a class="btn ghost" href="https://wa.me/77004570221?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D1%84%D0%BB%D1%8D%D1%88-%D0%B4%D0%B5%D0%BD%D1%8C%3F" target="_blank" rel="noopener">Спросить про флэш-день</a>
+      </div>
+      <div class="card">
+        <h3>INKLINK</h3>
+        <p>Встреча тату-сообщества: у студии в Instagram отдельные архивы сторис INKLINK за 2025 и 2026 годы. В 2026 году встреча прошла в Алматы.</p>
+        <ul>
+          <li><b>4 октября:</b> лекции, walk-in-day, showcases</li>
+          <li><b>5 октября:</b> Tattoo camp</li>
+        </ul>
+        <p class="small">Площадка: Repas workshop, Тургут Озала 184. Фото с мероприятия студия собрала в папку, ссылка в шапке её Instagram.</p>
+        <a class="btn ghost" href="https://www.instagram.com/tatu.mashina.collective/" target="_blank" rel="noopener">Instagram студии</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="studio" id="studio">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Студия</p>
+      <h2>Кирпич, дерево, зелёные стены и маски на стене</h2>
+      <p class="lead">Просторное помещение с зоной ожидания, кабинетами для работы и галереей рамок. В отзывах чаще всего пишут про атмосферу.</p>
+      <ul>
+        <li>Тату <span>по предварительной записи</span></li>
+        <li>Удаление татуировок <span>услуга в 2ГИС</span></li>
+        <li>Оплата <span>карта, наличные, QR</span></li>
+        <li>Парковка <span>10 мест рядом</span></li>
+      </ul>
+    </div>
+    <div class="photos">
+      <img src="img/wall.webp" alt="Зелёная стена студии с рамками и зеркалом с подсветкой" loading="lazy" width="900" height="1350">
+      <img src="img/masks.webp" alt="Стена с масками и фото-карточками" loading="lazy" width="900" height="1350">
+    </div>
+  </div>
+</section>
+
+<section class="masters" id="otzyvy">
+  <div class="wrap">
+    <p class="eyebrow">Отзывы из 2ГИС</p>
+    <h2>Что пишут клиенты</h2>
+    <div class="rev">
+      <figure><p>Мастер Василиса сделала работу аккуратно и внимательно к деталям, результатом клиентка осталась очень довольна. Салон назвала уютным и атмосферным.</p><figcaption>lina li, 8 октября 2026</figcaption></figure>
+      <figure><p>Эскиз у Аскара сделали в точности по желанию, до мелких деталей. После сеанса мастер несколько дней был на связи, пока не пришло время снимать плёнку.</p><figcaption>Hood B.k, 15 июня 2026</figcaption></figure>
+      <figure><p>Автор отзыва хвалит эскизы у Софии: сделала быстро и качественно.</p><figcaption>Катя Савченко, 21 мая 2026</figcaption></figure>
+      <figure><p>Два любимых мастера — Василиса (7rka.tattoo) и Никита (bonn.ttt). Спасибо всему коллективу студии.</p><figcaption>Оря Трахгенберг, 15 августа 2026</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="udalenie">
+  <div class="wrap">
+    <p class="eyebrow">Удаление</p>
+    <h2>Удаление татуировок</h2>
+    <p class="lead">Услуга указана в карточке 2ГИС, а в Instagram студии для неё есть отдельный раздел в актуальном. Методы и цены в открытых источниках не нашлись, их называют в WhatsApp.</p>
+    <p style="margin-top:24px"><a class="btn ghost" href="https://wa.me/77004570221?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%82%D0%B0%D1%82%D1%83%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8." target="_blank" rel="noopener">Спросить про удаление</a></p>
+  </div>
+</section>
+
+<section class="find" id="find">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Как найти</p>
+      <h2>Сырдария, 30</h2>
+      <dl>
+        <div><dt>Адрес</dt><dd>ул. Сырдария, 30, 1 этаж, Астана</dd></div>
+        <div><dt>Район</dt><dd>Байконыр</dd></div>
+        <div><dt>Часы</dt><dd>по предварительной записи</dd></div>
+        <div><dt>Оплата</dt><dd>карта, наличные, QR</dd></div>
+        <div><dt>Парковка</dt><dd>10 мест</dd></div>
+      </dl>
+      <a class="btn" href="https://wa.me/77004570221?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8E." target="_blank" rel="noopener">Написать в WhatsApp</a>
+      <p style="margin:18px 0 0;font-size:15px"><a href="https://2gis.kz/astana/firm/70000001096927435" target="_blank" rel="noopener">Открыть в 2ГИС</a></p>
+    </div>
+    <div class="box"><img src="img/cf/5.webp" alt="Зона ожидания: диваны, рамки с работами на серой стене" loading="lazy" width="560" height="560"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Тату Машина · Астана · <a href="https://www.instagram.com/tatu.mashina.collective/" target="_blank" rel="noopener">@tatu.mashina.collective</a></span>
+    <span>Сайт сделан по открытым данным 2ГИС и Instagram, декабрь 2026</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn" href="https://wa.me/77004570221?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%82%D0%B0%D1%82%D1%83." target="_blank" rel="noopener">Записаться</a>
+  <a class="btn ghost" href="#masters">Мастера</a>
+</div>
+
+<script>
+(function(){
+  var WA='https://wa.me/77004570221?text=';
+  function wa(t){return WA+encodeURIComponent(t);}
+  function H(t,sub){return {title:t,href:wa('Здравствуйте! Хочу тату '+sub),meta:null};}
+  var M=function(style){return [['Стиль',style],['Мастеров','13'],['Запись','заранее, в WhatsApp']];};
+  var SLIDES=[
+    {src:'img/cf/1.webp',alt:'Зал студии: кирпичная стена, деревянные колонны, красно-белый ковёр',sub:'Кирпич, колонны и ковёр в зале',h:{title:'Записаться на консультацию',href:wa('Здравствуйте! Хочу записаться на консультацию в студию.'),meta:[['Что здесь','зал, кабинеты, галерея'],['Мастеров','13'],['Запись','заранее, в WhatsApp']]}},
+    {src:'img/cf/2.webp',alt:'Графичная татуировка: девушка на пружинном коне среди линий и цифр',sub:'Графика и тонкая линия',h:{title:'Хочу такую графику',href:wa('Здравствуйте! Хочу тату в стиле графика и тонкая линия, как на фото на вашем сайте.'),meta:M('графика')}},
+    {src:'img/cf/3.webp',alt:'Рукав с японским драконом, красные акценты',sub:'Дракон в японской традиции',h:{title:'Хочу японский стиль',href:wa('Здравствуйте! Хочу тату в японском стиле, как на фото на вашем сайте.'),meta:M('японский')}},
+    {src:'img/cf/4.webp',alt:'Чёрно-серая татуировка: лицо девушки на предплечье',sub:'Портрет на предплечье',h:{title:'Хочу портрет',href:wa('Здравствуйте! Хочу тату-портрет, как на фото на вашем сайте.'),meta:M('реализм, портрет')}},
+    {src:'img/cf/5.webp',alt:'Зона ожидания: диваны и рамки с работами на серой стене',sub:'Зона ожидания и стена с рамками',h:{title:'Записаться на консультацию',href:wa('Здравствуйте! Хочу записаться на консультацию в студию.'),meta:[['Что здесь','диваны, галерея работ'],['Мастеров','13'],['Запись','заранее, в WhatsApp']]}},
+    {src:'img/cf/6.webp',alt:'Яркая татуировка в аниме-стиле с красным пламенем',sub:'Аниме в цвете',h:{title:'Хочу аниме-тату',href:wa('Здравствуйте! Хочу тату по аниме, как на фото на вашем сайте.'),meta:M('аниме, цвет')}},
+    {src:'img/cf/7.webp',alt:'Чёрно-серая татуировка: череп и кости на предплечье',sub:'Череп и био-органика',h:{title:'Хочу такую работу',href:wa('Здравствуйте! Хочу тату в стиле био-органика, как на фото на вашем сайте.'),meta:M('био-органика, блэкворк')}},
+    {src:'img/cf/8.webp',alt:'Рабочий кабинет: чёрная кушетка, софтбокс, картины на белой стене',sub:'Рабочий кабинет',h:{title:'Записаться на консультацию',href:wa('Здравствуйте! Хочу записаться на консультацию в студию.'),meta:[['Что здесь','кабинет с кушеткой'],['Мастеров','13'],['Запись','заранее, в WhatsApp']]}},
+    {src:'img/cf/9.webp',alt:'Чёрно-серая татуировка: лев на предплечье',sub:'Лев в реализме',h:{title:'Хочу реализм',href:wa('Здравствуйте! Хочу тату в стиле реализм, как на фото на вашем сайте.'),meta:M('реализм')}},
+    {src:'img/cf/10.webp',alt:'Большая работа на всю спину: чёрная графика с мордой зверя',sub:'Большая работа на спину',h:{title:'Хочу большую работу',href:wa('Здравствуйте! Хочу большую работу на спину, как на фото на вашем сайте.'),meta:M('крупная форма')}}
+  ];
+  var ROTATE=44, DEPTH=0.6, PERSPECTIVE=3, FALLOFF=0.56, FADE=0.1, GAP=0.05, LOOP=true;
+  var count = SLIDES.length;
+  var root = document.querySelector('.cf'), frame = root.querySelector('.cf-frame'), track = root.querySelector('.cf-track');
+  var cap = document.querySelector('.cf-cap'), sub = cap.querySelector('.sub'), ttl = cap.querySelector('h3 a'), dl = cap.querySelector('dl');
+  var dotsBox = document.querySelector('.cf-dots');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cards = [], dots = [];
+  SLIDES.forEach(function(s, i){
+    var c = document.createElement('div');
+    c.className = 'cf-card'; c.setAttribute('role','group'); c.setAttribute('aria-roledescription','слайд'); c.setAttribute('aria-label', (i+1)+' из '+count);
+    var img = new Image(); img.src = s.src; img.alt = s.alt; img.draggable = false; img.width = 560; img.height = 560;
+    if (i > 2 && i < count-2) img.loading = 'lazy';
+    c.appendChild(img); track.appendChild(c); cards.push(c);
+    var d = document.createElement('button'); d.type = 'button'; d.setAttribute('aria-label','Фото '+(i+1));
+    d.addEventListener('click', function(){ goTo(i); }); dotsBox.appendChild(d); dots.push(d);
+  });
+  var pos = 0, target = 0, width = 0, raf = null, drag = null, selected = -1;
+  function indexAt(p){ return ((Math.round(p) % count) + count) % count; }
+  function paint(){
+    if (!width) return;
+    var pitch = width * (1 + GAP);
+    cards.forEach(function(card, index){
+      var offset = index - pos;
+      if (LOOP){ offset = ((offset % count) + count) % count; if (offset > count/2) offset -= count; }
+      var dist = Math.abs(offset), ramp = Math.pow(dist, FALLOFF);
+      var tilt = Math.min(ROTATE * ramp, 82) * Math.sign(offset);
+      card.style.transform = 'translateX(calc(-50% + ' + (offset*pitch) + 'px)) translateZ(' + (-DEPTH*width*ramp) + 'px) rotateY(' + (-tilt) + 'deg)';
+      var edge = LOOP ? Math.min(1, Math.max(0, count/2 - dist)) : 1;
+      card.style.opacity = String(Math.max(0, 1 - FADE*dist) * edge);
+      card.style.zIndex = String(100 - Math.round(dist));
+    });
+  }
+  function select(i){
+    if (i === selected) return;
+    selected = i; var s = SLIDES[i];
+    sub.textContent = s.sub; ttl.textContent = s.h.title; ttl.href = s.h.href;
+    dl.innerHTML = s.h.meta.map(function(r){ return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'; }).join('');
+    cap.classList.remove('swap'); void cap.offsetWidth; cap.classList.add('swap');
+    dots.forEach(function(d, k){ d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+  }
+  function settle(t){
+    if (raf !== null) cancelAnimationFrame(raf);
+    target = t; select(indexAt(t));
+    if (reduce){ pos = t; paint(); raf = null; return; }
+    var step = function(){
+      var rem = target - pos;
+      if (Math.abs(rem) < 0.0004){ pos = target; paint(); raf = null; return; }
+      pos += rem * 0.16; paint(); raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  }
+  function clamp(p){ return LOOP ? p : Math.max(0, Math.min(count-1, p)); }
+  function goTo(i){ settle(clamp(LOOP ? i + Math.round((target - i)/count)*count : i)); }
+  function nudge(by){ settle(clamp(Math.round(target) + by)); }
+  frame.addEventListener('pointerdown', function(e){
+    if (raf !== null){ cancelAnimationFrame(raf); raf = null; }
+    frame.setPointerCapture(e.pointerId); target = pos;
+    drag = {id:e.pointerId, x:e.clientX, pos:pos, v:0, t:performance.now()};
+  });
+  frame.addEventListener('pointermove', function(e){
+    if (!drag || drag.id !== e.pointerId) return;
+    var pitch = width * (1 + GAP); if (!pitch) return;
+    var now = performance.now(), prev = pos;
+    pos = clamp(drag.pos - (e.clientX - drag.x)/pitch);
+    drag.v = ((pos - prev) / Math.max(now - drag.t, 1)) * 1000; drag.t = now;
+    select(indexAt(pos)); paint();
+  });
+  function endDrag(e){
+    if (!drag || drag.id !== e.pointerId) return;
+    var v = drag.v; drag = null;
+    settle(clamp(Math.round(pos + Math.max(-2, Math.min(2, v * 0.18)))));
+  }
+  frame.addEventListener('pointerup', endDrag);
+  frame.addEventListener('pointercancel', endDrag);
+  frame.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft'){ e.preventDefault(); nudge(-1); }
+    else if (e.key === 'ArrowRight'){ e.preventDefault(); nudge(1); }
+  });
+  root.querySelector('.cf-prev').addEventListener('click', function(){ nudge(-1); });
+  root.querySelector('.cf-next').addEventListener('click', function(){ nudge(1); });
+  function measure(){ width = cards[0].offsetWidth; frame.style.perspective = (width * PERSPECTIVE) + 'px'; paint(); }
+  new ResizeObserver(measure).observe(frame);
+  measure(); select(0);
+
+  /* К кому записаться */
+  var MASTERS=[
+    {n:'Даурен',ig:'zigermeister',q:['Даурен — «хранитель студии», как отвечает на отзыв сама студия. Клиент хвалит его доброту: принял как родного.','Татары Рулят, 10 июля 2026']},
+    {n:'Лиза',ig:'lisa.ptichka'},
+    {n:'Аскар',ig:'tattoo_bloody',q:['Эскиз сделали точно по желанию, до мелких деталей. После сеанса был на связи, пока не сняли плёнку.','Hood B.k, 15 июня 2026']},
+    {n:'Уля',ig:'inkubator.tt'},
+    {n:'Антоха',ig:'antoha.nakolet'},
+    {n:'Ассель',ig:'shakirovana.tt'},
+    {n:'Лаура',ig:'ragoza.tattoo'},
+    {n:'Аслан',ig:'aslan_tattoo'},
+    {n:'Kadath',ig:'kadath.ink'},
+    {n:'София',ig:'inktoxication_',q:['Эскизы у Софии делают быстро и качественно.','Катя Савченко, 21 мая 2026']},
+    {n:'Бонн',ig:'bonn_tattoo',q:['Один из двух любимых мастеров автора отзыва.','Оря Трахгенберг, 15 августа 2026']},
+    {n:'Василиса',ig:'7rka.tattoo',q:['Аккуратная работа с вниманием к деталям, результатом клиентка довольна.','lina li, 8 октября 2026']},
+    {n:'Валентин',ig:'valek.ink'}
+  ];
+  var box=document.getElementById('names'), panel=document.getElementById('panel'), btns=[];
+  function show(i){
+    var m=MASTERS[i];
+    btns.forEach(function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false');});
+    var q=m.q?'<blockquote>'+m.q[0]+'<cite>'+m.q[1]+', 2ГИС</cite></blockquote>':'<p class="none">В отзывах 2ГИС отдельных слов о мастере пока нет. Работы смотрите в Instagram.</p>';
+    panel.innerHTML='<h3>'+m.n+'</h3><p class="tag">@'+m.ig+'</p>'+q+'<div class="row"><a class="btn" target="_blank" rel="noopener" href="'+wa('Здравствуйте! Хочу записаться к мастеру '+m.n+' (@'+m.ig+').')+'">Записаться к мастеру</a><a class="btn ghost" target="_blank" rel="noopener" href="https://www.instagram.com/'+m.ig+'/">Его работы</a></div>';
+  }
+  MASTERS.forEach(function(m,i){
+    var b=document.createElement('button'); b.type='button'; b.textContent=m.n; b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',function(){show(i);}); box.appendChild(b); btns.push(b);
+  });
+  show(0);
+})();
+</script>
+</body>
+</html>
